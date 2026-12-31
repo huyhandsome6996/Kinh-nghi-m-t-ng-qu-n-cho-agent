@@ -4,3 +4,5 @@
 - Theo màn hình Huy cung cấp, cả hai REWORK_REQUIRED, kiểm thử cần bổ sung, phần toàn vẹn được báo đạt. RELEASE HOLD.
 - W8 mới là đề xuất tại thời điểm ảnh. Xác minh board cùng lịch sử ACK trước khi giao. Không khởi động trùng.
 - Việc kế tiếp là Tổng quản mới xác nhận sơ đồ và tự kiểm tra đồng bộ nhật ký. Đọc journal theo thời gian để cập nhật.
+
+- 01/01/2027 · TQ-DUAL-0101 đã tiếp quản. Đối chiếu hồ sơ với nghiệm thu độc lập, cả hai job REWORK_REQUIRED. W8 chờ lệnh, chưa giao từ phiên này. RELEASE HOLD. Trước khi gửi cần xác minh phiên, nhãn model, lịch sử ACK và khóa ghi.
