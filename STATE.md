@@ -1,0 +1,6 @@
+# Điểm tiếp quản
+
+- Đợt dual-worker-diary-01. Alpha trang chủ CarePartner, Beta Nhật ký gia đình.
+- Theo màn hình Huy cung cấp, cả hai REWORK_REQUIRED, kiểm thử cần bổ sung, phần toàn vẹn được báo đạt. RELEASE HOLD.
+- W8 mới là đề xuất tại thời điểm ảnh. Xác minh board cùng lịch sử ACK trước khi giao. Không khởi động trùng.
+- Việc kế tiếp là Tổng quản mới xác nhận sơ đồ và tự kiểm tra đồng bộ nhật ký. Đọc journal theo thời gian để cập nhật.
