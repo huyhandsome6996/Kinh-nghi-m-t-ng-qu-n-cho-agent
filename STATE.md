@@ -6,3 +6,5 @@
 - Việc kế tiếp là Tổng quản mới xác nhận sơ đồ và tự kiểm tra đồng bộ nhật ký. Đọc journal theo thời gian để cập nhật.
 
 - 01/01/2027 · TQ-DUAL-0101 đã tiếp quản. Đối chiếu hồ sơ với nghiệm thu độc lập, cả hai job REWORK_REQUIRED. W8 chờ lệnh, chưa giao từ phiên này. RELEASE HOLD. Trước khi gửi cần xác minh phiên, nhãn model, lịch sử ACK và khóa ghi.
+
+- Chiến dịch giao diện được phép điều phối và kiểm thử theo cặp. Mỗi thiết kế mới cần đề bài hoàn chỉnh, xuất và kiểm tra gói trước khi giao triển khai. Giữ RELEASE HOLD.
