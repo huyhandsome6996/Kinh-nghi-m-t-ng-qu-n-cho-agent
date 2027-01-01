@@ -1,0 +1,1 @@
+2027-01-02 02:01:23 +07:00 · W8-R1 · Tổng quản → chủ dự án. Kiểm trực tiếp kết nối nền. Dịch vụ phản hồi nhưng cả hai kênh đã cấu hình đều thiếu nhóm chứa dự án thiết kế. Không đổi quyền, không chuyển giao diện, chưa gửi lặp hoặc xuất bản thiết kế. Tổng quản cần kiểm lại phạm vi nhóm và miền trước khi thao tác. RELEASE HOLD.
