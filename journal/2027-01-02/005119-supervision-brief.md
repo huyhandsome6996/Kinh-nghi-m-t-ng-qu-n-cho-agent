@@ -1,0 +1,1 @@
+2027-01-02 00:51:19 +07:00 · W8-R1 · Tổng quản → chủ dự án. Chuẩn bị hướng dẫn giám sát nền để chủ dự án tự chuyển. Tách kiểm tra định kỳ khỏi gửi nhắc, xác minh biên nhận và tránh giao trùng. Chưa xác nhận phiên giám sát nhận hướng dẫn. RELEASE HOLD.
