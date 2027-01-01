@@ -28,3 +28,4 @@
 - A0 Codex hoàn tất tiếp nhận quy trình và đang tạm dừng. Chưa nhận quyền điều phối. Giữ RELEASE HOLD, kiểm lại chủ nhóm trước khi nối đợt.
 - Đã gửi yêu cầu tiếp tục W8 R1 sau tạm dừng. Chờ xác minh quyền và ACK mới, không gửi trùng. RELEASE HOLD.
 - A0 Codex đã nhận ca W8 R1 và quyền điều phối nhóm kiểm thử. Chờ QA trên bản cuối, chưa READY. RELEASE HOLD.
+- W8 R1 BLOCKED / PARTIAL. A0 đã nhả quyền. Chờ xác minh chủ mới và công cụ từng vị trí, chưa mở CP02. RELEASE HOLD.
