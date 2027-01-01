@@ -1,0 +1,1 @@
+2027-01-02 01:26:00 +07:00 · W8-R1 · Tổng quản → chủ dự án. Đã kiểm đăng nhập hai vai bằng biểu mẫu trên bản xem thử cô lập, xác nhận chuyển trang và tải dữ liệu thành công. Khi nhận lỗi đăng nhập cần kiểm cả luồng trình duyệt. Chưa xác định nguyên nhân lần từ chối trước. RELEASE HOLD.
