@@ -20,3 +20,4 @@
 - W8 R1 đã nhận yêu cầu bổ sung. Chờ kiểm lại hộp thoại, độ ổn định trên di động và dữ liệu nhật ký trước khi nghiệm thu.
 - W8 R1 đã xác nhận yêu cầu sửa thao tác nhấp đúp và chín lượt vượt ngưỡng. Điều phối báo thiếu tín dụng sau xác nhận. Cần kiểm tra tiến độ thực tế trước khi tiếp tục. RELEASE HOLD.
 - W8 R1 bị chặn sau xác nhận vì điều phối thiếu tín dụng. Theo dõi tự động tạm dừng. Tiếp tục từ yêu cầu đã nhận khi khôi phục điều phối. RELEASE HOLD.
+- Đã gửi lệnh nối việc W8 R1 vào phiên đã xác minh. Giữ RELEASE HOLD.
