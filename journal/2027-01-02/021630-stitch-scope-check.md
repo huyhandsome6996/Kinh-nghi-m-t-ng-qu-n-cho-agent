@@ -1,0 +1,1 @@
+2027-01-02 02:16:30 +07:00 · W8-R1 · Tổng quản → chủ dự án. Kiểm lại kết nối thiết kế. Nhóm đã được cấp quyền nhưng chưa gắn phiên. Kiểm duyệt tự động từ chối thao tác cấp quyền sử dụng độc quyền ngắn hạn để tránh tranh chấp. Chưa gửi thêm, giữ nguyên trạng thái điều phối. Kiểm gói mới khi có. RELEASE HOLD.
