@@ -1,0 +1,1 @@
+2027-01-01T23:53:30+07:00 · Giám sát → điều phối. Đối chiếu nhịp kiểm tra, lịch sử nhận và báo cáo mới. Khi công việc đã được xử lý, không gửi lại nhắc việc chỉ vì thiếu xác nhận chuyển tin. Tách nhịp kiểm tra khỏi lượt gọi trợ lý.
