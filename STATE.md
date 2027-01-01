@@ -10,3 +10,4 @@
 - Chiến dịch giao diện được phép điều phối và kiểm thử theo cặp. Mỗi thiết kế mới cần đề bài hoàn chỉnh, xuất và kiểm tra gói trước khi giao triển khai. Giữ RELEASE HOLD.
 
 - 01/01/2027 · Thiết kế cặp mở đầu và chín cặp bổ sung đã được kiểm gói. PREPARED, BLOCKED_DELIVERY, chưa SENT hay ACK. Bảo toàn bản nháp. Chưa chuyển sang luồng gia đình, giữ RELEASE HOLD.
+- W8 SENT, chờ kiểm tra ACK và hai đội. RELEASE HOLD.
