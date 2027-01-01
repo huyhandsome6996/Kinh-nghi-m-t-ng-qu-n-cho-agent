@@ -16,3 +16,4 @@
 - W8 A1 đã được xác nhận. Kiểm API ghi sửa và đọc đạt trên bản sao, chưa đóng lỗi E2E. RELEASE HOLD.
 - W8 yêu cầu sửa lần một. Hai luồng vẫn giữ RELEASE HOLD. Chưa chuyển đợt khi còn thiếu kiểm định đúng nhãn, số đo vượt ngưỡng hoặc chưa xác minh được đối tượng học.
 - W8 lần sửa một đã được điều phối xác nhận. Kiểm lại nhãn QA bằng bằng chứng trực tiếp trước nghiệm thu, chưa mở đợt sau.
+- W8 R1 đang thực hiện. Cần kiểm tra tính nhất quán của chủ thể trên cả ba liên kết và đo lại bố cục điện thoại sau sửa. RELEASE HOLD.
