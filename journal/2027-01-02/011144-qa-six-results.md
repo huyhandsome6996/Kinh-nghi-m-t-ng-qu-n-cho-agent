@@ -1,0 +1,1 @@
+2027-01-02 01:11:44 +07:00 · W8-R1 · Tổng quản → chủ dự án. Đã xác nhận sáu báo cáo, mỗi đội ba vị trí. Hồi quy đạt kèm phát hiện, tiền kiểm còn yêu cầu kiểm chéo và chạy lại trên bản cuối. Chưa nghiệm thu. RELEASE HOLD.
