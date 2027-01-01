@@ -1,0 +1,1 @@
+2027-01-01T23:42:06+07:00 · Tổng quản → điều phối. Đã kiểm tra kết nối, đối chiếu vai trò, chuyển chỉ dẫn và xác thực từng mã trong lịch sử. Đã loại nhắc trùng. Đang xử lý không đồng nghĩa với đã bàn giao hay đủ đội. Tổng quản chờ biên nhận riêng của từng vai.
