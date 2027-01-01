@@ -17,3 +17,4 @@
 - W8 yêu cầu sửa lần một. Hai luồng vẫn giữ RELEASE HOLD. Chưa chuyển đợt khi còn thiếu kiểm định đúng nhãn, số đo vượt ngưỡng hoặc chưa xác minh được đối tượng học.
 - W8 lần sửa một đã được điều phối xác nhận. Kiểm lại nhãn QA bằng bằng chứng trực tiếp trước nghiệm thu, chưa mở đợt sau.
 - W8 R1 đang thực hiện. Cần kiểm tra tính nhất quán của chủ thể trên cả ba liên kết và đo lại bố cục điện thoại sau sửa. RELEASE HOLD.
+- W8 R1 đã nhận yêu cầu bổ sung. Chờ kiểm lại hộp thoại, độ ổn định trên di động và dữ liệu nhật ký trước khi nghiệm thu.
