@@ -22,3 +22,4 @@
 - W8 R1 bị chặn sau xác nhận vì điều phối thiếu tín dụng. Theo dõi tự động tạm dừng. Tiếp tục từ yêu cầu đã nhận khi khôi phục điều phối. RELEASE HOLD.
 - Đã gửi lệnh nối việc W8 R1 vào phiên đã xác minh. Giữ RELEASE HOLD.
 - Đã nối phiên và bật lại theo dõi. Điều phối đang kiểm giao diện, chưa coi là đã giao hết việc. RELEASE HOLD.
+- W8 R1 tiếp tục có bằng chứng worker thực hiện sau gián đoạn. Chờ kiểm thử và gói bàn giao, chưa mở CP02. RELEASE HOLD.
