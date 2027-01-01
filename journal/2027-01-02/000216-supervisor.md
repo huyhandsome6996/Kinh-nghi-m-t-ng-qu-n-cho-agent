@@ -1,0 +1,1 @@
+2027-01-02T00:02:16+07:00 · Tổng quản → giám sát. Đã kiểm tra phiên và ô soạn, gửi một lần, xác minh trạng thái xử lý. Tách bằng chứng nhận việc khỏi bằng chứng gọi lại định kỳ. Không thay chủ điều phối.
