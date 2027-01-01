@@ -1,0 +1,1 @@
+2027-01-02 00:08:39 +07:00 · W8-R1 · Tổng quản → chủ dự án. Kiểm nhịp giám sát. Hai lượt cách 90 giây nhưng ba vai đều còn mục chưa xác minh gửi. Trạng thái sẵn sàng của bộ hẹn giờ chưa chứng minh thông báo đã tới. Cần đối chiếu biên nhận theo mã trước khi gửi tiếp. Giữ nguyên hàng đợi và RELEASE HOLD.
