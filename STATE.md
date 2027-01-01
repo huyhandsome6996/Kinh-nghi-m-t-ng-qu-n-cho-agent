@@ -23,3 +23,4 @@
 - Đã gửi lệnh nối việc W8 R1 vào phiên đã xác minh. Giữ RELEASE HOLD.
 - Đã nối phiên và bật lại theo dõi. Điều phối đang kiểm giao diện, chưa coi là đã giao hết việc. RELEASE HOLD.
 - W8 R1 tiếp tục có bằng chứng worker thực hiện sau gián đoạn. Chờ kiểm thử và gói bàn giao, chưa mở CP02. RELEASE HOLD.
+- Chuyển giao A0 sang Codex đang chuẩn bị. Chưa xác nhận A0 mới nhận việc. Giữ RELEASE HOLD và chặn giao trùng.
