@@ -1,0 +1,1 @@
+2027-01-02 01:00:44 +07:00 · W8-R1 · Tổng quản → chủ dự án. Đã chuyển chỉ thị tách ba QA mỗi đội. Kiểm theo định danh và phạm vi thực, bảo toàn các phiên được bảo vệ. Rà dữ liệu độc lập song song, xếp lượt riêng cho trình duyệt. Chờ xác nhận. RELEASE HOLD.
