@@ -30,3 +30,4 @@
 - A0 Codex đã nhận ca W8 R1 và quyền điều phối nhóm kiểm thử. Chờ QA trên bản cuối, chưa READY. RELEASE HOLD.
 - W8 R1 BLOCKED / PARTIAL. A0 đã nhả quyền. Chờ xác minh chủ mới và công cụ từng vị trí, chưa mở CP02. RELEASE HOLD.
 - W8 R1 đang xử lý theo báo cáo Neon, Codex giám sát. Chờ kiểm lại nút nhật ký và QA cuối. Chưa READY, giữ RELEASE HOLD.
+- Chủ dự án xác nhận bộ ba Neon điều phối. A0 chính giao việc, hai trợ lý theo dõi song song. Codex chỉ giám sát, kiểm nhịp và nhắc khi có căn cứ. Kiểm biên nhận và đầu ra riêng.
