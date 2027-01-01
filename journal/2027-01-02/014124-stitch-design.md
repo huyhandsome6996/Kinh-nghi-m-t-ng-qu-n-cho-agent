@@ -1,0 +1,1 @@
+2027-01-02 01:41:24 +07:00 · W8-R1 · Tổng quản → chủ dự án. Đối chiếu giao diện tham chiếu với ba trang nghiệp vụ trên hai kích thước. Ghi nhận vấn đề nút trợ lý bị ẩn hoặc che hành động. Đã soạn ba đặc tả thiết kế độc lập, chưa thay đổi sản phẩm. RELEASE HOLD.
