@@ -25,3 +25,4 @@
 - W8 R1 tiếp tục có bằng chứng worker thực hiện sau gián đoạn. Chờ kiểm thử và gói bàn giao, chưa mở CP02. RELEASE HOLD.
 - Chuyển giao A0 sang Codex đang chuẩn bị. Chưa xác nhận A0 mới nhận việc. Giữ RELEASE HOLD và chặn giao trùng.
 - Hồ sơ chuyển giao Codex đã sẵn sàng. Tổng quản kiểm ACK và hoạt động thực trước khi giao qua inbox riêng. Giữ RELEASE HOLD, chưa mở đợt tiếp.
+- A0 Codex hoàn tất tiếp nhận quy trình và đang tạm dừng. Chưa nhận quyền điều phối. Giữ RELEASE HOLD, kiểm lại chủ nhóm trước khi nối đợt.
