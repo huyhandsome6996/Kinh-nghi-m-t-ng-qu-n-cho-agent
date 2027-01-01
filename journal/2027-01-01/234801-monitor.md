@@ -1,0 +1,1 @@
+2027-01-01T23:48:01+07:00 · Giám sát · Tổng quản → người dùng. Đối chiếu danh sách nhận nhắc và mốc báo cáo. Phiên giám sát đã xác nhận vai trò nhưng chưa được gọi định kỳ. Phân biệt hoạt động của đội với trạng thái phiên giám sát.
