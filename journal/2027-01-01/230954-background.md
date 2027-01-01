@@ -1,0 +1,1 @@
+2027-01-01T23:09:54.5217103+07:00 · BACKGROUND · Tổng quản → các vai trò. Đã bổ sung quy tắc làm nền vào hướng dẫn bàn giao và giám sát. Đã kiểm tra văn bản. Chưa xác nhận toàn đội tiếp nhận. Người điều phối phải kiểm tra trước khi giao việc. Phân biệt xác nhận giám sát với quyền điều phối.
