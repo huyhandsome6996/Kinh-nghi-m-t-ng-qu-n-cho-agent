@@ -12,3 +12,4 @@
 - 01/01/2027 · Thiết kế cặp mở đầu và chín cặp bổ sung đã được kiểm gói. PREPARED, BLOCKED_DELIVERY, chưa SENT hay ACK. Bảo toàn bản nháp. Chưa chuyển sang luồng gia đình, giữ RELEASE HOLD.
 - W8 SENT, chờ kiểm tra ACK và hai đội. RELEASE HOLD.
 - W8 ACK, đang phân việc. Kiểm tra sáu vị trí QA trước khi nghiệm thu. RELEASE HOLD.
+- Hai luồng W8 có bằng chứng đang làm, chờ điều phối xác nhận QA và bàn giao. RELEASE HOLD.
