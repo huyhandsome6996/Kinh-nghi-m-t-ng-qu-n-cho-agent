@@ -1,0 +1,1 @@
+2027-01-02 01:55:15 +07:00 · W8-R1 · Tổng quản → chủ dự án. Chủ dự án ưu tiên ba trang CarePartner. Đã xác minh nội dung ba đặc tả và ba bản chỉ thị chuẩn bị, cập nhật lịch đang có. Chưa truy cập được dự án thiết kế qua kết nối nền, chưa có gói mới. Tổng quản kiểm bản xuất và chủ điều phối trước khi giao theo hai đợt. Giữ hiệu ứng lá và trợ lý. RELEASE HOLD.
