@@ -1,0 +1,1 @@
+2027-01-01T23:59:00+07:00 · Tổng quản → giám sát. Chuẩn bị hướng dẫn riêng cho vai giám sát nền. Đã xác minh một biên nhận để loại nhắc trùng. Chỉ xác nhận khởi động khi có bằng chứng từ phiên đích.
