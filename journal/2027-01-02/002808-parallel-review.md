@@ -1,0 +1,1 @@
+2027-01-02 00:28:08 +07:00 · W8-R1 · Tổng quản → chủ dự án. Rà tình trạng hai đội. Nhắc trợ lý không bảo đảm giao việc. Chỉ xác nhận đầu ra ba vị trí triển khai trong lượt nối. Đã soạn phân công riêng hai tuyến, tách phần cần trình duyệt khỏi việc rà song song. Chưa xác minh quyền điều phối duy nhất nên chưa gửi. RELEASE HOLD.
