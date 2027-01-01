@@ -1,0 +1,1 @@
+2027-01-02 00:41:34 +07:00 · W8-R1 · Tổng quản → chủ dự án. Đã đối chiếu bảng phân việc, hai đội đủ mười vị trí triển khai được gửi việc cùng ba QA. Có tám báo cáo từ cả hai tuyến. Một QA chờ lượt, hai vị trí thiếu phiên riêng. Một nhắc trợ lý chưa xác minh gửi nên không lặp. Tiếp tục kiểm bằng chứng. RELEASE HOLD.
