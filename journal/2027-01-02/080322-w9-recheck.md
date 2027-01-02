@@ -1,0 +1,1 @@
+2027-01-02 08:03:22 +07:00 · W8 R1 và W9 · Tổng quản → chủ dự án. Kiểm lại bảng công việc và đối chiếu đủ 20 mã SHA-256 với lần kiểm trước, không thay đổi. Chưa có bản xuất mới hoặc xác nhận chủ điều phối hiện hành. Tổng quản giữ yêu cầu sửa riêng, chờ bằng chứng mới, tránh giao trùng. RELEASE HOLD.
