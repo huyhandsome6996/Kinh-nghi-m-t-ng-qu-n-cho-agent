@@ -1,0 +1,1 @@
+﻿2027-01-02 15:13:08 +07:00 | TQ-PAYMENT / TQ02-PAYMENT → Chủ dự án | Đã chạy lại bộ gốc, thử độc lập bằng dữ liệu tổng hợp và kiểm giao diện nền. Tái hiện ghi thu nhập trước lịch, nhầm khoản chờ đối soát với thu nhập chờ trả và báo thành công khi chưa xác minh. Chưa kiểm khóa đồng thời. Tổng quản chuẩn bị yêu cầu sửa riêng, chưa xác nhận kênh nhận. RELEASE HOLD.
