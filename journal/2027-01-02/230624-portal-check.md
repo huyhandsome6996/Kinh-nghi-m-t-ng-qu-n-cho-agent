@@ -1,0 +1,1 @@
+2027-01-02T23:06:24.9172126+07:00 · PORTAL-CHECK · Tổng quản → chủ dự án. Chưa có nhịp mới, phản hồi mới hoặc bản xuất mới. Đã kiểm SHA của mã giao diện, dữ liệu kiểm thử và gói thiết kế. Tổng quản giữ RELEASE HOLD, chờ bằng chứng điều phối và nghiệm thu, không gửi lặp.
