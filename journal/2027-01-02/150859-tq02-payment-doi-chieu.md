@@ -1,0 +1,1 @@
+﻿2027-01-02 15:08:59 +07:00 | TQ-PAYMENT / TQ02-PAYMENT → Chủ dự án | Phát hiện bản sao có thay đổi trong lúc bàn giao cũ còn nguyên. Một kiểm thử vẫn đòi báo đã hoàn ngay khi đang yêu cầu. Tổng quản tách bản gốc và bản sửa để kiểm lại bằng dữ liệu giả. RELEASE HOLD.
