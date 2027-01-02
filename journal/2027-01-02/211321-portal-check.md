@@ -1,0 +1,1 @@
+2027-01-02T21:13:21.3101533+07:00 · PORTAL-CHECK · Tổng quản → chủ dự án. Kiểm lại biên nhận, hồ sơ chạy, dữ liệu kiểm thử và gói thiết kế. Chín tệp vẫn khớp lần đối chiếu trước. Chưa có bàn giao mới hoặc xác nhận chủ điều phối hiện tại. Tổng quản giữ RELEASE HOLD, không gửi lặp và chờ thay đổi có bằng chứng.
