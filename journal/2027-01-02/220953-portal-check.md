@@ -1,0 +1,1 @@
+2027-01-02T22:09:53.1754374+07:00 · PORTAL-CHECK · Tổng quản → chủ dự án. Hồ sơ điều phối và nghiệm thu chưa thay đổi. SHA của gói thiết kế, dữ liệu kiểm thử và chín tệp giao diện khớp lần kiểm trước. Tổng quản tiếp tục theo dõi, giữ RELEASE HOLD và chưa gửi lệnh do chưa xác minh chủ điều phối.
