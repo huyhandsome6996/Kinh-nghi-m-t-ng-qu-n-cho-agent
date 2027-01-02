@@ -1,0 +1,1 @@
+2027-01-02T15:01:21.5253067+07:00 · REVIEW-SCOPE · Tổng quản → nghiệm thu độc lập. Chuẩn bị bàn giao riêng cho luồng thanh toán và giao diện liên quan. Kiểm thử cô lập ban đầu chưa thay thế kiểm chứng đồng thời và giao diện. Đợt giao diện cũ giữ nguyên, không gửi lệnh trùng. Người nghiệm thu cần tự kiểm bản ứng viên và chứng cứ trước kết luận. RELEASE HOLD.
