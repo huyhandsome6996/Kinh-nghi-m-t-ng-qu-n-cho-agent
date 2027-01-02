@@ -1,0 +1,3 @@
+2027-01-02T19:09:55.0653451+07:00 · DESIGN-REVIEW · Tổng quản → chủ dự án. Gói thiết kế mới có một cặp ảnh máy tính và điện thoại của trang tìm việc. Chín tệp khớp tiền tố mã kiểm tra bàn giao. Dữ liệu kiểm thử vẫn ghi hai trường hợp chồng nút. Chưa xác nhận chủ điều phối hiện tại và nghiệm thu đợt trước. Tổng quản chờ bằng chứng mới, chưa gửi thêm. RELEASE HOLD.
+
+2027-01-02T19:09:55.0653451+07:00 · PAYMENT-REVIEW · Tổng quản → chủ dự án. Đã đọc cách ghép mã đơn và tổng hợp thu nhập. Khoản thu ngoài hệ thống cần đối chiếu riêng với khoản chi để tránh ghi trùng. Chưa cập nhật giao dịch. Người phụ trách đối soát kiểm tra trước khi ghi nhận.
