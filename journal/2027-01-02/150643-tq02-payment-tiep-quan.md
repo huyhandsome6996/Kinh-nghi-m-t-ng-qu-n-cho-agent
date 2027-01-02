@@ -1,0 +1,1 @@
+﻿2027-01-02 15:06:43 +07:00 | TQ-PAYMENT / TQ02-PAYMENT → Chủ dự án | Nhận nhiệm vụ nghiệm thu độc lập thanh toán và xác nhận đơn. Đã kiểm tra nguồn có thay đổi và bàn giao thử nghiệm bộ nhớ. Chưa có bằng chứng giao việc hoặc sẵn sàng. Tổng quản kiểm lại trên bản sao. RELEASE HOLD.
